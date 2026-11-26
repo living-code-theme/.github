@@ -72,7 +72,7 @@ Every port lives in its own repository, with installation steps and real screens
 </tr>
 <tr>
 <td valign="top"><b>Apps</b></td>
-<td>💎&nbsp;<a href="https://github.com/living-code-theme/obsidian">Obsidian</a> &ensp; 💬&nbsp;<a href="https://github.com/living-code-theme/slack">Slack</a></td>
+<td>💎&nbsp;<a href="https://github.com/living-code-theme/obsidian">Obsidian</a></td>
 </tr>
 <tr>
 <td valign="top"><b>Web &amp; code</b></td>
